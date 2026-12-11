@@ -1,0 +1,190 @@
+{
+  "natividad": {
+    "titulo": ["25 de diciembre", "SOLEMNIDAD DE LA NATIVIDAD DEL SEÑOR"],
+    "nota": "Para este día figuran dos formularios, por si una misma comunidad participa dos veces en la Misa. En este caso, en una de ellas se puede emplear el formulario 1, en la otra, el 2.",
+    "formularios": [
+      {
+        "numero": "1",
+        "introduccion": "Exultantes en la fe unámonos, hermanos, a los cristianos de todo el mundo y oremos para que la salvación inaugurada con el nacimiento de Cristo llegue a los confines de la tierra:",
+        "peticiones": [
+          "Para que los hijos de la Iglesia, que celebran hoy con alegría el misterio de la Navidad, renazcan a una nueva vida de justicia, de amor y de paz, roguemos al Señor.",
+          "Para que todos los hombres lleguen a conocer a Cristo, el Señor, y se reúnan alrededor del que ha venido a buscar y a salvar a los que estaban perdidos, roguemos al Señor.",
+          "Para que el Hijo de Dios, que ha querido compartir nuestra naturaleza humana, dé alegría a los que lloran, salud a los enfermos, ayuda a los moribundos y consuelo divino a los que en estas fiestas se sienten solos y tristes, roguemos al Señor.",
+          "Para que crezca en nuestras familias, reunidas en estas fiestas, la fe en Jesús, Hijo de Dios y Salvador nuestro, roguemos al Señor."
+        ],
+        "cierre": "Señor Jesucristo, que por el misterio de la Navidad has querido compartir las fatigas y limitaciones de la familia humana, escucha las oraciones de tu Iglesia y haz que arraigue en nosotros la certeza de que la vida eterna consiste en conocer al Padre y a ti, su enviado, que vives y reinas por los siglos de los siglos."
+      },
+      {
+        "numero": "2",
+        "introduccion": "Oremos, hermanos, al Señor que, siendo rico, se ha hecho pobre para enriquecernos con su pobreza:",
+        "peticiones": [
+          "Por la santa Iglesia, para que todos sus fieles vivan con alegría y anuncien con valentía el misterio del Hijo de Dios, único Señor y Salvador de todos los hombres, roguemos al Señor.",
+          "Para que los que buscan la verdad descubran el Evangelio y acojan con alegría la buena nueva del nacimiento del Salvador, roguemos al Señor.",
+          "Por los que en estos días de Navidad lloran la ausencia de los seres queridos, para que no pierdan la esperanza de reencontrarlos en el reino de Dios, roguemos al Señor.",
+          "Por los que en otros años celebraban con nosotros las fiestas de Navidad (esta noche santa) y han dejado ya este mundo, para que contemplen en el reino eterno la faz gloriosa de Cristo, el Señor, roguemos al Señor."
+        ],
+        "cierre": "Muestra, Señor, tu bondad al pueblo que te implora, y haz que los que celebramos con gozo el nacimiento de tu Hijo consigamos los bienes que te hemos pedido. Por Jesucristo, nuestro Señor."
+      }
+    ]
+  },
+  "sagrada_familia": {
+    "titulo": ["FIESTA DE LA SAGRADA FAMILIA"],
+    "introduccion": "Oremos, hermanos, a Jesucristo, el Señor, que, para santificar la familia, quiso compartir la vida de un hogar humano:",
+    "peticiones": [
+      "Para que el Señor, que quiso participar de la vida de familia en el hogar de María y José, mantenga en paz y armonía a todas las familias cristianas, roguemos al Señor.",
+      "Para que los novios sientan la presencia de Dios en la vivencia de su amor mutuo y se preparen santamente para su matrimonio, roguemos al Señor.",
+      "Para que Dios ilumine y consuele a las familias desunidas, a los esposos que han de vivir separados por causa del trabajo, a los hijos de los divorciados, a los hogares sin hijos y a los que lloran la muerte de sus familiares, roguemos al Señor.",
+      "Para que nos esforcemos por vivir en paz y armonía con nuestros familiares (con los miembros de nuestra comunidad), superando con bondad, comprensión y caridad fraterna nuestras mutuas desavenencias, roguemos al Señor."
+    ],
+    "cierre": "Señor Dios nuestro, que has querido que tu Hijo, engendrado antes de todos los siglos, fuera miembro de una familia humana, escucha nuestras súplicas y haz que los padres y madres de familia participen de la fecundidad de tu amor, y que sus hijos crezcan en sabiduría, entendimiento y gracia ante ti y ante los hombres. Por Jesucristo, nuestro Señor."
+  },
+  "esteban": {
+    "titulo": ["26 de diciembre", "FIESTA DE SAN ESTEBAN, PROTOMÁRTIR"],
+    "introduccion": "Oremos, hermanos, a Jesús, el Señor, a quien Esteban oraba contemplándolo a la derecha de Dios, y pidamos como él por el bien de los hombres:",
+    "peticiones": [
+      "Para que el Señor conceda a los pastores de la Iglesia fidelidad a la oración y al ministerio de la Palabra y otorgue a todos los fieles dar siempre testimonio de Cristo con firmeza y valentía, roguemos al Señor.",
+      "Para que los diáconos, llenos del Espíritu Santo, vivan con conciencia pura el ministerio que han recibido y, con sus obras, anuncien la fe que predican con sus palabras, roguemos al Señor.",
+      "Para que los agonizantes, al llegar al momento de la muerte, esperen con fe firme contemplar a Jesús a la derecha de Dios y, llenos de paz, entreguen confiados su espíritu al Señor, roguemos al Señor.",
+      "Para que el Rey del cielo, que, por amor a los hombres se revistió de carne humana, infunda en nosotros aquella misma fortaleza que otorgó a Esteban, el primer testigo e imitador de su pasión y muerte, roguemos al Señor."
+    ],
+    "cierre": "Dios nuestro, que quisiste que san Esteban, lleno de gracia y de poder, hiciera prodigios entre la gente y le concediste la fuerza del Espíritu, para que hablara con sabiduría delante de los que lo perseguían, escucha nuestras oraciones y concédenos imitar el ejemplo del testimonio de quien fue el primero en derramar su sangre por el nombre de Cristo. Él, que vive y reina por los siglos de los siglos."
+  },
+  "juan": {
+    "titulo": ["27 de diciembre", "FIESTA DE SAN JUAN, APÓSTOL Y EVANGELISTA"],
+    "introduccion": "Dirijamos, hermanos, nuestra oración al Hijo de Dios, que reveló sus misterios al discípulo amado, y pidámosle que escuche con amor la voz de los que lo invocan:",
+    "peticiones": [
+      "Para que el ejemplo de san Juan, que dejó las redes y a su padre para seguir a Cristo, anime a los fieles a abandonar el mar agitado de preocupaciones mundanas y a buscar la paz del reino del Señor, roguemos al Señor.",
+      "Para que el que existía desde el principio y ha querido acampar entre nosotros se manifieste a los hombres y sea acogido por la fe de los que aún no lo conocen, roguemos al Señor.",
+      "Para que los que sufren en el cuerpo o en el espíritu experimenten, en estos días de Navidad, la paz y el amor que Cristo ha traído al mundo con su nacimiento, roguemos al Señor.",
+      "Para que, al meditar en estos días el misterio del nacimiento de Cristo, crezca nuestra unión con el Padre y con el Hijo, Cristo, el Señor, roguemos al Señor."
+    ],
+    "cierre": "Escucha, Señor, las oraciones de tu Iglesia y haz que, iluminada por las enseñanzas del apóstol y evangelista san Juan, llegue a penetrar tus misterios y a cumplir los mandamientos que nos has revelado. Por Jesucristo, nuestro Señor."
+  },
+  "inocentes": {
+    "titulo": ["28 de diciembre", "FIESTA DE LOS SANTOS INOCENTES, MÁRTIRES"],
+    "introduccion": "Oremos, hermanos, al Señor, que a unos niños que aún no hablaban ni eran capaces de combatir, los ha hecho testigos de su reino y les ha concedido la palma del martirio:",
+    "peticiones": [
+      "Por los niños bautizados, que aún no son capaces de confesar la fe con sus palabras: para que Dios haga fructificar en ellos los dones del bautismo recibido y conceda a sus padres el gozo de creer que la gracia divina los ha convertido ya en hijos amados de Dios, roguemos al Señor.",
+      "Por los que persiguen a la Iglesia: para que la sangre de los mártires les obtenga la conversión y puedan compartir con los santos la alegría del reino de Dios, roguemos al Señor.",
+      "Por los padres que lloran la muerte de sus hijos: para que el Señor les dé la fuerza necesaria para superar su pena y sepan encontrar en la fe consuelo para sus lágrimas, roguemos al Señor.",
+      "Por nosotros y cuantos se han encomendado a nuestras oraciones: para que, al celebrar las fiestas de Navidad, nuestros corazones se inflamen en el deseo de conocer y amar los dones que nos aporta el nacimiento de Cristo, roguemos al Señor."
+    ],
+    "cierre": "Escucha, Señor, nuestras súplicas y acoge en tu reino a todos los inocentes del mundo, víctimas del odio, de la violencia y del egoísmo de los hombres; y haz que nosotros, con nuestra conducta, demos siempre claro testimonio del Evangelio de tu Hijo, que vive y reina por los siglos de los siglos."
+  },
+  "santa_maria": {
+    "titulo": ["1 de enero", "SOLEMNIDAD DE SANTA MARÍA, MADRE DE DIOS"],
+    "introduccion": "Levantemos, hermanos, nuestra voz suplicante al Señor y, por la poderosa intercesión de la Madre de su Hijo, imploremos la misericordia divina en favor de todos los hombres:",
+    "peticiones": [
+      "Para que los fieles, a imitación de María, mediten y conserven en su corazón y anuncien con celo lo que han oído del Hijo de Dios, roguemos al Señor.",
+      "Para que los hombres de todas las razas y pueblos descubran que tienen un único Dios, Padre de todos, y nunca se comporten como enemigos unos de otros, roguemos al Señor.",
+      "Para que llegue a la presencia del Señor el lamento de los que sufren a causa de las guerras, y pronto puedan experimentar el retorno de la paz a sus hogares y naciones, roguemos al Señor.",
+      "Para que los que hoy nos hemos reunido para dedicar al Señor las primicias de este año nuevo vivamos en paz todos sus días y podamos ver con salud y alegría su fin, roguemos al Señor."
+    ],
+    "cierre": "Tu trono, Dios nuestro, permanece para siempre, y tus años no se acaban: escucha, pues, nuestras súplicas y bendice el año que hoy comenzamos: que nuestro trabajo cotidiano nos dé el pan de cada día, y nuestras almas encuentren también el alimento necesario para avanzar en el camino del bien y en la contemplación fiel de tu palabra. Por Jesucristo, nuestro Señor."
+  },
+  "domingo": {
+    "titulo": ["II DOMINGO DESPUÉS DE NAVIDAD"],
+    "introduccion": "Invoquemos, hermanos, la misericordia de nuestro Dios, que en su nacimiento se ha manifestado al mundo como Salvador y Redentor:",
+    "peticiones": [
+      "Para que vele con bondad por su Iglesia, la conserve intacta en su peregrinación por el mundo y venga en auxilio de sus pastores, roguemos al Señor.",
+      "Para que reine la paz en todas las naciones, y todos los pueblos sean cada día más conscientes de la fraternidad que Cristo ha traído al mundo con su nacimiento, roguemos al Señor.",
+      "Para que los pobres y los enfermos, los exiliados y los que sufren los horrores de la guerra experimenten en estos días la paz y el amor que Cristo trae a los hombres, roguemos al Señor.",
+      "Para que las familias de nuestra comunidad sepan acoger a Cristo en la persona de los pobres y enfermos, roguemos al Señor."
+    ],
+    "cierre": "Escucha, Señor, nuestras oraciones y haz que quienes celebramos con alegría el nacimiento de tu Hijo seamos liberados de todo mal y progresemos en el conocimiento de la verdad. Por Jesucristo, nuestro Señor."
+  },
+  "epifania": {
+    "titulo": ["6 de enero", "SOLEMNIDAD DE LA EPIFANÍA DEL SEÑOR"],
+    "introduccion": "Presentemos, hermanos, nuestras oraciones al Señor en este día santo en que Dios ha manifestado su poder a las naciones, la salvación a los pueblos y a nosotros la luz radiante de su gloria:",
+    "peticiones": [
+      "Por la santa Iglesia de Dios, para que ilumine a los hombres con la luz que resplandece en el rostro de Cristo, disipe las tinieblas de los que viven en el error y dé ánimo a los fieles, para que, con valentía hagan brillar la luz del Evangelio ante todas las naciones, roguemos al Señor.",
+      "Por las Iglesias que acaban de nacer en los diversos pueblos, para que su juventud y vigor sean levadura de vida para todas las comunidades cristianas, roguemos al Señor.",
+      "Por los pueblos que aún no han sido iluminados por el Evangelio y por aquellos que, habiendo conocido a Cristo, han abandonado el camino de la verdad, para que confiesen a Cristo como Señor y lo adoren como Dios verdadero, roguemos al Señor.",
+      "Por nosotros, que hemos sido llamados de las tinieblas a la luz admirable de Cristo, para que nos afiancemos en la fe verdadera y sigamos con fidelidad las enseñanzas del Evangelio, roguemos al Señor."
+    ],
+    "cierre": "Escucha nuestras oraciones, Dios todopoderoso y eterno, y haz que los que hemos conocido y adorado a tu Hijo, Rey y Señor de todos los pueblos, vivamos siempre como hijos de la luz y nos esforcemos para iluminar con la luz de Cristo a todos los pueblos y naciones. Por Jesucristo, nuestro Señor."
+  },
+  "bautismo": {
+    "titulo": ["FIESTA DEL BAUTISMO DEL SEÑOR"],
+    "introduccion": "Oremos, hermanos, a nuestro Salvador, que quiso ser bautizado para santificar nuestro bautismo y renovar por él al hombre caído, y pidámosle que se compadezca de quienes ha querido que fueran sus hermanos:",
+    "peticiones": [
+      "Para que Cristo, el Siervo de Dios, en quien el Padre se complace, mire con amor a todos los que se preparan para el bautismo o la confirmación o preparan el bautismo de sus hijos, roguemos al Señor.",
+      "Para que Cristo, el Elegido de Dios, para llevar el derecho a las naciones, ilumine a los que buscan a Dios con sinceridad de corazón, les haga oír la voz potente y magnífica del Padre, que los llama a escuchar a su Hijo amado, y los conduzca hacia el bautismo, roguemos al Señor.",
+      "Para que Cristo, el Enviado del Padre, que no quiebra la caña resquebrajada ni apaga la mecha que aún humea, conceda la salud a los que viven oprimidos por el diablo, roguemos al Señor.",
+      "Para que Cristo, el Hijo amado, que quiso ser bautizado en el Jordán para dar fuerza a nuestro bautismo, nos haga descubrir y amar la grandeza del bautismo cristiano, don del amor de Dios a los hombres, roguemos al Señor."
+    ],
+    "cierre": "Padre todopoderoso, que haces resonar tu voz magnífica en las aguas del bautismo y en la unción de la confirmación, escucha nuestras oraciones y concede a los bautizados cumplir fielmente las promesas de su bautismo y ser testigos valientes de la fe. Por Jesucristo, nuestro Señor."
+  },
+  "ferias": {
+    "1": {
+      "titulo": ["LUNES"],
+      "introduccion": "Oremos, hermanos, a Cristo, nuestro Dios, que se ha aparecido en el mundo y ha querido convivir entre los hombres:",
+      "peticiones": [
+        "Para que el Hijo de Dios, que al entrar en el mundo inauguró la etapa definitiva de la historia, conceda a todos los fieles vivir la vida nueva iniciada en estos días con su nacimiento, roguemos al Señor.",
+        "Para que el Rey del cielo, que en la noche de Navidad anunció por sus ángeles la paz a los hombres, aleje de todas las naciones los horrores de la guerra, roguemos al Señor.",
+        "Para que Cristo, el Señor, luz que al venir al mundo alumbra a todo hombre, ilumine con la claridad del Evangelio a quienes aún lo desconocen, roguemos al Señor.",
+        "Para que el Hijo de Dios, que con su nacimiento nos abrió el camino de su reino, reciba en su gloria a nuestros familiares y amigos que otros años celebraron con nosotros estas fiestas, roguemos al Señor."
+      ],
+      "cierre": "Señor, Dios nuestro, que quisiste que tu Hijo, al participar de nuestra naturaleza, fuera la primicia de una humanidad nueva, escucha nuestra oración y haz que, renovados en el espíritu, tengamos parte en la vida de aquel que quiso participar de nuestra humanidad y contigo vive y reina por los siglos de los siglos."
+    },
+    "2": {
+      "titulo": ["MARTES"],
+      "introduccion": "Invoquemos, hermanos, a Cristo, el Hijo de Dios, que en su nacimiento nos ha manifestado la misericordia de Dios Padre, y pidámosle por las necesidades de todos los hombres:",
+      "peticiones": [
+        "Para que el Hijo de Dios, que se ha hecho hombre para ser el buen pastor de la Iglesia, conceda al Papa N., a nuestro obispo N. y a todos los obispos, presbíteros y diáconos apacentar con celo las comunidades que tienen encomendadas, roguemos al Señor.",
+        "Para que el Rey del cielo, que con su nacimiento ha unido cielo y tierra, otorgue a los que buscan la verdad descubrir y acoger con gozo las riquezas de su Evangelio, roguemos al Señor.",
+        "Para que Cristo, que quiso asumir las debilidades humanas, sea la fuerza de los débiles y el consuelo de los tristes y de los que se sienten solos, roguemos al Señor.",
+        "Para que el Hijo de Dios, que descendió al mundo para que los hombres pudieran subir al cielo, admita en su gloria a nuestros familiares y amigos difuntos, roguemos al Señor."
+      ],
+      "cierre": "Escucha, Señor, la oración de tu pueblo y atiende benignamente sus deseos; que quienes, al recordar el nacimiento de tu Hijo, nos alegramos por el inicio de nuestra salvación veamos renovada nuestra dignidad de hijos tuyos. Por Jesucristo, nuestro Señor."
+    },
+    "3": {
+      "titulo": ["MIÉRCOLES"],
+      "introduccion": "Levantemos confiados nuestros ojos al Señor, que ha enviado a su Hijo al mundo y con él quiere darnos todos los bienes:",
+      "peticiones": [
+        "Para que la Iglesia, iluminada por el nacimiento de Cristo, goce de paz abundante y sea para el mundo signo del amor de Dios a los hombres, roguemos al Señor.",
+        "Para que el pueblo de Israel, cuyo padre Abraham saltó de alegría por el día de Cristo y cuyos profetas anunciaron su venida, alcance la salvación que les fue anunciada, roguemos al Señor.",
+        "Para que quienes en estos días de Navidad se sienten solos o tristes hallen consuelo en la contemplación de la pobreza de Cristo, roguemos al Señor.",
+        "Para que todos nosotros, alegres por el nacimiento de Cristo, sintamos la urgencia de anunciar el Evangelio a nuestros hermanos, roguemos al Señor."
+      ],
+      "cierre": "Creador eterno del universo, que, al nacer como hombre, has querido ser nuestro Salvador, escucha la oración de tu Iglesia y concédenos con abundancia los bienes que te hemos pedido con fe. Tú, que vives y reinas por los siglos de los siglos."
+    },
+    "4": {
+      "titulo": ["JUEVES"],
+      "introduccion": "Oremos, hermanos, al Padre, por medio de Jesucristo, su Hijo que, siendo rico, se hizo pobre para enriquecernos con su pobreza:",
+      "peticiones": [
+        "Por la santa Iglesia de Dios: para que, llena de gozo, celebre la presencia de Dios en medio de los hombres, roguemos al Señor.",
+        "Por los hombres de todas las religiones: para que lleguen a conocer a Cristo y encuentren en él la plenitud de aquella verdad que desean, roguemos al Señor.",
+        "Por los que en estos días de Navidad están lejos de sus hogares: para que sientan el consuelo de saberse hijos de la gran familia de Dios, roguemos al Señor.",
+        "Por los que estamos aquí reunidos: para que, al celebrar el nacimiento de Cristo, renazcamos a una vida nueva de justicia y santidad, roguemos al Señor."
+      ],
+      "cierre": "Escucha, Dios todopoderoso, las oraciones de tu pueblo y haz que el Redentor del mundo sacie, con los dones de su venida, la sed de quienes le suplican. Él, que vive y reina por los siglos de los siglos."
+    },
+    "5": {
+      "titulo": ["VIERNES"],
+      "introduccion": "Oremos, hermanos, a Dios Padre, que en el nacimiento de su Hijo ha manifestado su amor a los hombres, y, confiados, presentémosle nuestras plegarias:",
+      "peticiones": [
+        "Para que el Señor, que ha querido que su Hijo compartiera la vida de familia en el hogar de José y María, conserve en su paz a las familias cristianas, roguemos al Señor.",
+        "Para que los hombres, de un confín al otro de la tierra, contemplen la salvación de Dios manifestada en el nacimiento de Cristo, roguemos al Señor.",
+        "Para que el Señor dé fortaleza a los débiles, fuerza a los que están tentados, protección a los que se encuentran en peligro y libertad a los oprimidos, roguemos al Señor.",
+        "Para que todos nosotros podamos un día participar de la vida eterna de Cristo, que ha querido compartir nuestra vida temporal, roguemos al Señor."
+      ],
+      "cierre": "Señor Dios, rico en misericordia y amor, escucha nuestras oraciones y haz que los que celebramos con alegría el nacimiento de tu Hijo, nos veamos libres de todo mal y obtengamos los bienes que te hemos pedido. Por Jesucristo, nuestro Señor."
+    },
+    "6": {
+      "titulo": ["SÁBADO"],
+      "introduccion": "Oremos a Jesús, el Señor, que, como el esposo que sale de su alcoba, ha brillado como Salvador de los hombres para librarnos de la oscuridad e inaugurar un reino de luz y felicidad:",
+      "peticiones": [
+        "Para que los pastores de la Iglesia mediten en su corazón lo que han oído del Hijo de Dios hecho hombre y lo anuncien con celo a sus hermanos, roguemos al Señor.",
+        "Para que los que gobiernan en los pueblos dirijan sus decisiones hacia una verdadera paz y no aparten nunca a sus súbditos del camino que conduce a Cristo, roguemos al Señor.",
+        "Para que lleguen a la presencia del Señor las lágrimas de los débiles, de los oprimidos y de los que sufren, y su brazo poderoso los libre de sus males, roguemos al Señor.",
+        "Para que todos nosotros sepamos recibir a Cristo como lo recibió María y, con ella, conservemos y meditemos sus palabras en nuestro corazón, roguemos al Señor."
+      ],
+      "cierre": "Dios nuestro, que por medio de santa María Virgen has dado al mundo a tu Hijo, gloria de Israel y luz de todos los pueblos, escucha nuestras oraciones y concédenos que, a imitación de María, proclamemos a Cristo como Redentor y lo adoremos como Dios Salvador. Él, que vive y reina por los siglos de los siglos."
+    }
+  },
+  "enero2": {
+    "etiqueta": "2 de enero. Puede añadirse:",
+    "peticion": "Para que Dios conceda a los monjes y monjas que, apartados de las vanidades del mundo y con un rostro resplandeciente como el de Moisés por su intimidad con Dios, iluminen a la Iglesia como lo hicieron san Basilio y san Gregorio, roguemos al Señor."
+  }
+}
