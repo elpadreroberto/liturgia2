@@ -1,4 +1,4 @@
-const CACHE='liturgia2-v20';
+const CACHE='liturgia2-v21';
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(['./','./index.html','./app.js'])));
   self.skipWaiting();
